@@ -6,9 +6,15 @@
 Costin:
 * 
 * 
+
+***
+
 Aleksandr:
 * 
 * 
+
+***
+
 Aitor:
 * 
 * 
