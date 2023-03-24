@@ -4,8 +4,8 @@
 
 
 Costin:
-*[Decimales: Ecuación de segundo grado](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/9)
-* 
+* [Decimales: Ecuación de segundo grado](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/9)
+
 
 ***
 
