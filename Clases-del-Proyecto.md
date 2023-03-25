@@ -1,11 +1,11 @@
-### Decimales:
+### Decimales
 * [Ecuación de segundo grado](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/9)
 * [Eliminar decimales al numero](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/8)
 * [Redondear número al alza](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/7)
 
 ***
 
-### ArrayUtils:
+### ArrayUtils
 * [Calcular máximo](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/3)
 * [Calcular mínimo](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/4)
 * [Calcular mediana](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/2)
@@ -14,7 +14,7 @@
 
 ***
 
-### Numero:
+### Numero
 * [esPrimo](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/10)
 * [Factorial](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/11)
 * [Pasar a horas, minutos y segundos](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/12)
@@ -24,7 +24,7 @@
 
 ***
 
-### StringUtils:
+### StringUtils
 * [LongitudNombre](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/17)
 * [TodoMayus y todoMinus](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/18)
 * [Ocurrencias](https://github.com/SergioAC52/DAM-Entornos-P3-Sergio/issues/19)
